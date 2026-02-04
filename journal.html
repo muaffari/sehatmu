@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Jurnal Refleksi - sehatMu</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec5b",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display transition-colors duration-200">
+<div class="flex h-screen overflow-hidden">
+<!-- Sidebar Navigation -->
+<aside class="w-64 border-r border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 flex flex-col justify-between py-6 px-4 shrink-0 h-full">
+<div class="flex flex-col gap-8">
+<div class="flex items-center gap-3 px-2">
+<div class="bg-primary/20 p-2 rounded-xl">
+<span class="material-symbols-outlined text-primary text-3xl font-bold">spa</span>
+</div>
+<div class="flex flex-col">
+<h1 class="text-slate-900 dark:text-white text-lg font-bold leading-none">sehatMu</h1>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium">Mental Modern</p>
+</div>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" href="dashboard.html">
+<span class="material-symbols-outlined">home</span>
+<p class="text-sm font-semibold">Beranda</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg bg-primary text-slate-900 transition-colors" href="journal.html">
+<span class="material-symbols-outlined">edit_note</span>
+<p class="text-sm font-bold">Jurnal</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" href="breathing.html">
+<span class="material-symbols-outlined">dark_mode</span>
+<p class="text-sm font-semibold">Meditasi</p>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" href="#">
+<span class="material-symbols-outlined">psychology</span>
+<p class="text-sm font-semibold">Konseling</p>
+</a>
+</nav>
+<div class="mt-4 pt-4 border-t border-slate-100 dark:border-slate-800">
+<p class="px-3 text-[10px] uppercase tracking-wider font-bold text-slate-400 mb-2">Entri Sebelumnya</p>
+<div class="flex flex-col gap-1 overflow-y-auto max-h-[300px] no-scrollbar">
+<a class="px-3 py-2 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 group" href="#">
+<p class="text-xs font-bold text-slate-700 dark:text-slate-300">14 Mar - Syukur Pagi</p>
+<p class="text-[10px] text-slate-500 truncate">Hari ini aku merasa sangat...</p>
+</a>
+<a class="px-3 py-2 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 group" href="#">
+<p class="text-xs font-bold text-slate-700 dark:text-slate-300">12 Mar - Melepas Penat</p>
+<p class="text-[10px] text-slate-500 truncate">Setelah bekerja keras di...</p>
+</a>
+<a class="px-3 py-2 rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 group" href="#">
+<p class="text-xs font-bold text-slate-700 dark:text-slate-300">10 Mar - Harapan Baru</p>
+<p class="text-[10px] text-slate-500 truncate">Melihat matahari terbit...</p>
+</a>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" href="#">
+<span class="material-symbols-outlined">settings</span>
+<p class="text-sm font-semibold">Pengaturan</p>
+</a>
+<button class="w-full bg-primary text-slate-900 font-bold py-3 px-4 rounded-xl flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined text-lg">add_circle</span>
+<span class="text-sm">Sesi Baru</span>
+</button>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 overflow-y-auto bg-background-light dark:bg-background-dark p-8">
+<div class="max-w-4xl mx-auto flex flex-col gap-8">
+<!-- Page Header -->
+<header class="flex flex-col gap-2">
+<div class="flex items-center gap-2 text-slate-500 dark:text-slate-400 text-sm font-medium">
+<span>Beranda</span>
+<span class="material-symbols-outlined text-xs">chevron_right</span>
+<span class="text-slate-900 dark:text-white font-semibold">Jurnal Refleksi</span>
+</div>
+<div class="flex justify-between items-end">
+<div>
+<h2 class="text-4xl font-black text-slate-900 dark:text-white tracking-tight">Jurnal Refleksi</h2>
+<p class="text-slate-600 dark:text-slate-400 mt-1">Luangkan waktu untuk dirimu sendiri.</p>
+</div>
+<div class="text-right">
+<p class="text-sm font-bold text-slate-900 dark:text-white">Kamis, 15 Maret 2024</p>
+<p class="text-xs text-slate-500">Kesehatan Emosional: Stabil</p>
+</div>
+</div>
+</header>
+<!-- Daily Prompt Card -->
+<section class="bg-white dark:bg-slate-900 rounded-2xl shadow-sm border border-slate-200/60 dark:border-slate-800 overflow-hidden flex flex-col md:flex-row">
+<div class="md:w-1/3 h-48 md:h-auto relative">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/40 to-emerald-500/20"></div>
+<img alt="Green plants aesthetic" class="w-full h-full object-cover mix-blend-overlay" data-alt="Calm aesthetic green leaves and nature patterns" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyiSi5u7J-Pz6wbukTPGsoHymDhpo9o0Pgu_gjEKv0sl_qGT-kAQjxuRBMlGEf-Z2BNdyHG6O6wMrjTnynbG-Q0D1p_jDIbAx_-idf_PE4OTAhWbQqZOlHnk34Ml9zp4phqDByQ0IREAR98t6oDSOqpAKkFUj7hGe6Ai2KhSOq_QZ8EL83iR-loFLeAZujxREmHlfzCKjYtYVzfVIOHllcd7B2yG6ZLGxQk7eKgA-tkqAvw5WmWtBCgaiPYb68ap--FcaoXjdetsqN"/>
+</div>
+<div class="flex-1 p-6 flex flex-col justify-center gap-2">
+<span class="inline-flex items-center gap-1.5 text-emerald-600 dark:text-emerald-400 text-xs font-bold uppercase tracking-widest">
+<span class="material-symbols-outlined text-sm">lightbulb</span>
+                            Prompt Harian
+                        </span>
+<h3 class="text-xl font-bold text-slate-900 dark:text-white">Inspirasi Hari Ini</h3>
+<p class="text-slate-600 dark:text-slate-300 text-lg leading-relaxed italic">
+                            "Apa satu hal yang membuatmu tersenyum hari ini?"
+                        </p>
+</div>
+</section>
+<!-- Journaling Editor -->
+<section class="flex flex-col gap-4">
+<div class="bg-white dark:bg-slate-900 rounded-2xl shadow-xl shadow-slate-200/50 dark:shadow-none border border-slate-200/60 dark:border-slate-800 overflow-hidden">
+<div class="p-6 border-b border-slate-100 dark:border-slate-800 flex items-center gap-4">
+<div class="h-10 w-10 rounded-full border-2 border-primary/30 p-0.5">
+<img alt="User Profile" class="w-full h-full rounded-full object-cover" data-alt="User avatar profile picture in high resolution" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBd86gvg0EtqRGFejvMkx3hY1TAmp75QjG38fohRpPnw_l0b_YtpfhYUKZRITFgBtJVKJjL6Vg4ehZ16egvkNzZpsStYmpscN0oNvDPYMldCgApKrcl10n1c7RFyGnuSWaewCZaiw-m33reEB4d5962ETx4UtijWQM4KdqgbeM1_VrDnLa5AjpJIF-tUWFUMiHNXz2Cqm3rfYI6SoGJvovhqzbeIHE8RTBe4ddPJbsAb9a_muWBd77CbDKfkpJNlQGVgOsc_ok1fvo7"/>
+</div>
+<div>
+<h4 class="text-sm font-bold text-slate-900 dark:text-white">Entri Baru</h4>
+<p class="text-[10px] text-slate-400 font-medium">Auto-save aktif</p>
+</div>
+</div>
+<div class="relative">
+<textarea class="w-full min-h-[400px] p-8 text-slate-800 dark:text-slate-200 text-lg leading-relaxed bg-transparent border-none focus:ring-0 placeholder:text-slate-300 dark:placeholder:text-slate-700 resize-none font-medium" placeholder="Tulis Jurnal... Mulailah menuangkan perasaanmu di sini."></textarea>
+</div>
+<div class="p-4 bg-slate-50/50 dark:bg-slate-800/50 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
+<div class="flex items-center gap-1">
+<button class="p-2 text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">sentiment_satisfied</span>
+</button>
+<button class="p-2 text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">image</span>
+</button>
+<button class="p-2 text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">attach_file</span>
+</button>
+<button class="p-2 text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">link</span>
+</button>
+</div>
+<div class="flex items-center gap-3">
+<span class="text-xs text-slate-400 font-medium mr-2">124 kata</span>
+<button class="px-6 py-2.5 bg-primary text-slate-900 font-bold rounded-xl hover:opacity-90 transition-opacity shadow-lg shadow-primary/20">
+                                    Simpan Entri
+                                </button>
+</div>
+</div>
+</div>
+<div class="flex justify-center gap-8 py-4">
+<div class="flex items-center gap-2 text-slate-400">
+<span class="material-symbols-outlined text-sm">lock</span>
+<span class="text-xs font-semibold">Terenkripsi End-to-End</span>
+</div>
+<div class="flex items-center gap-2 text-slate-400">
+<span class="material-symbols-outlined text-sm">visibility_off</span>
+<span class="text-xs font-semibold">Privasi Terjaga</span>
+</div>
+</div>
+</section>
+</div>
+</main>
+</div>
+</body></html>

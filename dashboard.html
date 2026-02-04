@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#7de830",
+                        "background-light": "#f7f8f6",
+                        "background-dark": "#182111",
+                        "sage": "#728863",
+                        "soft-blue": "#e3f2fd"
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#141811] dark:text-white font-display">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Navbar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 dark:border-gray-800 bg-white dark:bg-background-dark px-6 md:px-10 py-3 sticky top-0 z-50">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3 text-[#141811] dark:text-primary">
+<div class="size-8 bg-primary rounded-lg flex items-center justify-center text-white">
+<span class="material-symbols-outlined">psychology</span>
+</div>
+<h2 class="text-[#141811] dark:text-white text-xl font-bold leading-tight tracking-[-0.015em]">sehatMu</h2>
+</div>
+    <nav class="hidden md:flex items-center gap-9">
+    <a class="text-primary text-sm font-bold leading-normal" href="dashboard.html">Dashboard</a>
+    <a class="text-[#141811] dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary transition-colors" href="journal.html">Jurnal</a>
+    <a class="text-[#141811] dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary transition-colors" href="breathing.html">Meditasi</a>
+    <a class="text-[#141811] dark:text-gray-300 text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Komunitas</a>
+    </nav>
+</div>
+<div class="flex flex-1 justify-end gap-4 items-center">
+<label class="hidden sm:flex flex-col min-w-40 h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full bg-gray-100 dark:bg-gray-800">
+<div class="text-sage flex items-center justify-center pl-4">
+<span class="material-symbols-outlined text-[20px]">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 border-none bg-transparent focus:ring-0 h-full placeholder:text-sage px-2 text-sm" placeholder="Cari konten kesehatan..." value=""/>
+</div>
+</label>
+<div class="flex gap-2">
+<button class="flex items-center justify-center rounded-xl h-10 w-10 bg-gray-100 dark:bg-gray-800 text-[#141811] dark:text-white">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="flex items-center justify-center rounded-xl h-10 w-10 bg-gray-100 dark:bg-gray-800 text-[#141811] dark:text-white">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-primary" data-alt="User profile picture of Budi Santoso" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBIceTQchXK_Y_AcwnuIdEpI_zKFJLY_Hur2PSskhhf5D46QkjKAN6TybyxUBsvc6qYMOgQRfpAJiqRsOVX2RMwAAOfCTzUdVKMui67On4fXrpEuHeLEtlVsfXhHlp0aJgSz5Evaz4IvdY8LIvRw-n-uzuA3AoZizd0s_y0UDSZdXCvVoyUry6GDGbs0Gk9BGFDqAKQSePs3TUhASczPSiy0G4f3ddJqmvBAdN6sbpx6TNC0eU0o_1qgaglAcz2WAIhpJ-NT7PM5B3N");'></div>
+</div>
+</header>
+<div class="flex flex-1 flex-col lg:flex-row max-w-[1440px] mx-auto w-full">
+<!-- Sidebar -->
+<aside class="w-full lg:w-72 bg-white dark:bg-background-dark border-r border-gray-200 dark:border-gray-800 p-6 flex flex-col gap-8">
+<div class="flex flex-col gap-6">
+<div class="flex gap-3 items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-xl size-12" data-alt="Portrait of Budi Santoso" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCoX3WGlkOlP8FhpY2XYonNJvVVYJoGL3B1Jl3j8TJ9zW6ML77aQy-TdjcwpE2piyDVOP9dDgrjRJJbgbaae0Zxs83j5aI74sLLW0QGRa53qO8ABG-gpzLFdWWozweTuXHKLIDZ3H6nMOVlv-AI2060EUCKioL0nerKxwuv2ZfulLeQ8uMdiZujjyy3u7bvb61sjocHPDQl2c9FgFQDeJuXc5tBwz5osXW7HmSg8XEDxl5Pjel0AO4h2psNDTNnJoaxMkeVWYJQagcZ");'></div>
+<div class="flex flex-col">
+<h1 class="text-[#141811] dark:text-white text-base font-bold">Budi Santoso</h1>
+<p class="text-sage text-xs font-medium px-2 py-0.5 bg-primary/10 rounded-full w-fit">Premium Member</p>
+</div>
+</div>
+                    <div class="flex flex-col gap-1">
+                    <a href="dashboard.html" class="flex items-center gap-3 px-3 py-3 rounded-xl bg-primary text-white">
+                    <span class="material-symbols-outlined">grid_view</span>
+                    <p class="text-sm font-bold">Beranda</p>
+                    </a>
+                    <a href="journal.html" class="flex items-center gap-3 px-3 py-3 rounded-xl hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+                    <span class="material-symbols-outlined text-sage">menu_book</span>
+                    <p class="text-sm font-medium">Jurnal Saya</p>
+                    </a>
+                    <a href="breathing.html" class="flex items-center gap-3 px-3 py-3 rounded-xl hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+                    <span class="material-symbols-outlined text-sage">air</span>
+                    <p class="text-sm font-medium">Latihan Napas</p>
+                    </a>
+                    <a href="#" class="flex items-center gap-3 px-3 py-3 rounded-xl hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+                    <span class="material-symbols-outlined text-sage">support_agent</span>
+                    <p class="text-sm font-medium">Konsultasi Ahli</p>
+                    </a>
+                    <a href="#" class="flex items-center gap-3 px-3 py-3 rounded-xl hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+                    <span class="material-symbols-outlined text-sage">groups</span>
+                    <p class="text-sm font-medium">Komunitas</p>
+                    </a>
+                    </div>
+</div>
+<div class="mt-auto bg-soft-blue dark:bg-blue-900/20 p-4 rounded-xl">
+<h4 class="text-xs font-bold text-blue-700 dark:text-blue-300 uppercase tracking-wider mb-2">Tips Hari Ini</h4>
+<p class="text-xs text-blue-800 dark:text-blue-200 leading-relaxed">Luangkan waktu 5 menit untuk bernapas dalam-dalam saat merasa cemas.</p>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1 p-6 md:p-10 flex flex-col gap-8">
+<!-- Header Section -->
+<section>
+<h1 class="text-[#141811] dark:text-white text-3xl font-extrabold leading-tight">Selamat datang kembali, Budi</h1>
+<p class="text-sage dark:text-gray-400 text-lg mt-1 font-medium">Bagaimana perasaanmu hari ini?</p>
+</section>
+<!-- Mood Check-in -->
+<section class="bg-white dark:bg-gray-900 p-6 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-800">
+<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4">
+<button class="flex flex-col items-center gap-3 p-4 rounded-2xl bg-primary/10 hover:bg-primary/20 transition-all group">
+<span class="material-symbols-outlined text-4xl text-yellow-500 group-hover:scale-110 transition-transform">sentiment_very_satisfied</span>
+<span class="text-sm font-bold text-gray-700 dark:text-gray-200">Senang</span>
+</button>
+<button class="flex flex-col items-center gap-3 p-4 rounded-2xl bg-blue-50 dark:bg-blue-900/10 hover:bg-blue-100 transition-all group">
+<span class="material-symbols-outlined text-4xl text-blue-400 group-hover:scale-110 transition-transform">sentiment_satisfied</span>
+<span class="text-sm font-bold text-gray-700 dark:text-gray-200">Biasa saja</span>
+</button>
+<button class="flex flex-col items-center gap-3 p-4 rounded-2xl bg-indigo-50 dark:bg-indigo-900/10 hover:bg-indigo-100 transition-all group">
+<span class="material-symbols-outlined text-4xl text-indigo-400 group-hover:scale-110 transition-transform">sentiment_dissatisfied</span>
+<span class="text-sm font-bold text-gray-700 dark:text-gray-200">Sedih</span>
+</button>
+<button class="flex flex-col items-center gap-3 p-4 rounded-2xl bg-orange-50 dark:bg-orange-900/10 hover:bg-orange-100 transition-all group">
+<span class="material-symbols-outlined text-4xl text-orange-400 group-hover:scale-110 transition-transform">mood_bad</span>
+<span class="text-sm font-bold text-gray-700 dark:text-gray-200">Cemas</span>
+</button>
+<button class="flex flex-col items-center gap-3 p-4 rounded-2xl bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 transition-all group">
+<span class="material-symbols-outlined text-4xl text-gray-400 group-hover:scale-110 transition-transform">bedtime</span>
+<span class="text-sm font-bold text-gray-700 dark:text-gray-200">Lelah</span>
+</button>
+</div>
+</section>
+<!-- Quick Access Cards -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Write Journal Card -->
+<div class="bg-white dark:bg-gray-900 p-6 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col gap-4 group cursor-pointer hover:border-primary transition-colors">
+<div class="size-12 rounded-xl bg-primary/20 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">edit_note</span>
+</div>
+<div>
+<h3 class="text-lg font-bold dark:text-white">Tulis Jurnal</h3>
+<p class="text-sage text-sm mt-1">Tuangkan pikiranmu hari ini untuk ketenangan batin.</p>
+</div>
+                <a href="journal.html" class="mt-2 inline-flex items-center gap-2 text-primary font-bold text-sm">
+                        Mulai Menulis <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                    </a>
+</div>
+<!-- Breathing Exercise Card -->
+<div class="bg-white dark:bg-gray-900 p-6 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col gap-4 group cursor-pointer hover:border-blue-400 transition-colors">
+<div class="size-12 rounded-xl bg-blue-100 dark:bg-blue-900/30 text-blue-500 flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">air</span>
+</div>
+<div>
+<h3 class="text-lg font-bold dark:text-white">Latihan Napas</h3>
+<p class="text-sage text-sm mt-1">Sesi 5 menit untuk meredakan stres seketika.</p>
+</div>
+                <a href="breathing.html" class="mt-2 inline-flex items-center gap-2 text-blue-500 font-bold text-sm">
+                        Mulai Latihan <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                    </a>
+</div>
+<!-- Weekly Summary Card -->
+<div class="bg-white dark:bg-gray-900 p-6 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col gap-4 group cursor-pointer hover:border-purple-400 transition-colors">
+<div class="size-12 rounded-xl bg-purple-100 dark:bg-purple-900/30 text-purple-500 flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">bar_chart</span>
+</div>
+<div>
+<h3 class="text-lg font-bold dark:text-white">Ringkasan Mingguan</h3>
+<p class="text-sage text-sm mt-1">Lihat progres kesehatan mentalmu minggu ini.</p>
+</div>
+                <a href="weekly.html" class="mt-2 inline-flex items-center gap-2 text-purple-500 font-bold text-sm">
+                        Lihat Laporan <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                    </a>
+</div>
+</section>
+<!-- Bottom Section: Stats or Recent Activity -->
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-6 pb-10">
+<div class="bg-white dark:bg-gray-900 p-6 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-800">
+<div class="flex items-center justify-between mb-6">
+<h3 class="font-bold text-lg dark:text-white">Aktivitas Terakhir</h3>
+<button class="text-sm text-primary font-bold">Lihat Semua</button>
+</div>
+<div class="space-y-4">
+<div class="flex items-center gap-4">
+<div class="size-10 rounded-full bg-green-100 flex items-center justify-center text-green-600">
+<span class="material-symbols-outlined text-xl">self_improvement</span>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold dark:text-white">Meditasi Pagi</p>
+<p class="text-xs text-sage">Hari ini, 07:30</p>
+</div>
+<span class="text-xs font-bold text-gray-500">10 Menit</span>
+</div>
+<div class="flex items-center gap-4 border-t border-gray-50 dark:border-gray-800 pt-4">
+<div class="size-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-600">
+<span class="material-symbols-outlined text-xl">book_5</span>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold dark:text-white">Penulisan Jurnal</p>
+<p class="text-xs text-sage">Kemarin, 21:00</p>
+</div>
+<span class="text-xs font-bold text-gray-500">500 Kata</span>
+</div>
+</div>
+</div>
+<div class="bg-primary/5 dark:bg-primary/10 p-6 rounded-2xl border border-primary/20 flex flex-col justify-between">
+<div>
+<h3 class="font-bold text-lg text-sage dark:text-primary mb-2">Pencapaian Kamu</h3>
+<p class="text-sm text-sage mb-6">Kamu telah menjaga rutinitas selama 7 hari berturut-turut! Luar biasa!</p>
+</div>
+<div class="flex items-end justify-between">
+<div class="flex -space-x-3">
+<div class="size-10 rounded-full bg-white dark:bg-gray-800 border-2 border-primary flex items-center justify-center text-primary" title="Streak 7 Hari">
+<span class="material-symbols-outlined text-xl">workspace_premium</span>
+</div>
+<div class="size-10 rounded-full bg-white dark:bg-gray-800 border-2 border-primary flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-xl">verified</span>
+</div>
+<div class="size-10 rounded-full bg-white dark:bg-gray-800 border-2 border-primary flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-xl">military_tech</span>
+</div>
+</div>
+<button class="bg-primary text-white px-6 py-2 rounded-xl font-bold text-sm shadow-md hover:shadow-lg transition-all">
+                            Bagikan Progres
+                        </button>
+</div>
+</div>
+</section>
+</main>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Breathing Space - Breathe</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#4c7fe6",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#111621",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .breathing-circle-glow {
+            box-shadow: 0 0 60px 20px rgba(76, 127, 230, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display transition-colors duration-500">
+<div class="relative flex h-screen w-full flex-col overflow-hidden">
+<header class="flex items-center justify-between px-10 py-6 z-10">
+<div class="flex items-center gap-3">
+<div class="text-primary">
+<svg class="size-8" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-[#111317] dark:text-white text-xl font-bold leading-tight tracking-tight">Latihan Napas</h2>
+</div>
+<div class="flex items-center gap-6">
+    <nav class="hidden md:flex items-center gap-8">
+    <a class="text-[#111317] dark:text-gray-300 text-sm font-medium hover:text-primary transition-colors" href="journal.html">Jurnal</a>
+    <a class="text-[#111317] dark:text-gray-300 text-sm font-medium hover:text-primary transition-colors" href="weekly.html">Ringkasan</a>
+    </nav>
+<button class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-800 transition-colors text-[#111317] dark:text-white">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<button class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-800 transition-colors text-[#111317] dark:text-white">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+</header>
+<main class="flex-1 flex flex-col items-center justify-center relative px-4">
+<div class="text-center mb-12">
+<h1 class="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-4 tracking-tight">Inhale</h1>
+<p class="text-gray-500 dark:text-gray-400 text-lg">Gently fill your lungs</p>
+</div>
+<div class="relative flex items-center justify-center">
+<div class="absolute w-96 h-96 bg-primary/10 rounded-full blur-3xl"></div>
+<div class="relative z-10 w-64 h-64 md:w-80 md:h-80 flex items-center justify-center">
+<div class="absolute inset-0 bg-primary/20 rounded-full scale-110 opacity-50"></div>
+<div class="absolute inset-0 bg-primary/30 rounded-full scale-105 opacity-70"></div>
+<div class="w-full h-full bg-primary rounded-full flex items-center justify-center shadow-2xl breathing-circle-glow">
+<div class="w-1/2 h-1/2 bg-white/20 rounded-full backdrop-blur-sm"></div>
+</div>
+</div>
+</div>
+<div class="mt-16 flex flex-col items-center gap-8">
+<div class="flex gap-4 items-center text-gray-400 dark:text-gray-500">
+<span class="text-sm font-semibold uppercase tracking-widest text-primary">Inhale</span>
+<span class="h-1 w-8 bg-gray-200 dark:bg-gray-800 rounded-full"></span>
+<span class="text-sm font-semibold uppercase tracking-widest">Hold</span>
+<span class="h-1 w-8 bg-gray-200 dark:bg-gray-800 rounded-full"></span>
+<span class="text-sm font-semibold uppercase tracking-widest">Exhale</span>
+</div>
+</div>
+</main>
+<footer class="w-full max-w-[960px] mx-auto pb-12 px-4">
+<div class="flex flex-col items-center gap-4">
+<h2 class="text-[#111317] dark:text-gray-300 text-sm font-bold uppercase tracking-wider">Session Duration</h2>
+<div class="flex w-full max-w-sm h-12 items-center justify-center rounded-xl bg-white dark:bg-gray-900 shadow-sm border border-gray-100 dark:border-gray-800 p-1.5">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-primary has-[:checked]:text-white text-gray-500 dark:text-gray-400 text-sm font-bold transition-all">
+<span class="truncate">1 min</span>
+<input checked="" class="invisible w-0" name="duration" type="radio" value="1 min"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-primary has-[:checked]:text-white text-gray-500 dark:text-gray-400 text-sm font-bold transition-all">
+<span class="truncate">2 mins</span>
+<input class="invisible w-0" name="duration" type="radio" value="2 mins"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-primary has-[:checked]:text-white text-gray-500 dark:text-gray-400 text-sm font-bold transition-all">
+<span class="truncate">3 mins</span>
+<input class="invisible w-0" name="duration" type="radio" value="3 mins"/>
+</label>
+</div>
+</div>
+</footer>
+<div class="absolute bottom-6 left-1/2 -translate-x-1/2 flex gap-1 items-center opacity-30 pointer-events-none">
+<div class="w-1.5 h-1.5 bg-gray-400 rounded-full"></div>
+<div class="w-1.5 h-1.5 bg-gray-400 rounded-full"></div>
+<div class="w-1.5 h-1.5 bg-primary rounded-full"></div>
+<div class="w-1.5 h-1.5 bg-gray-400 rounded-full"></div>
+<div class="w-1.5 h-1.5 bg-gray-400 rounded-full"></div>
+</div>
+</div>
+<div class="fixed top-1/2 left-8 -translate-y-1/2 hidden xl:flex flex-col gap-8 opacity-20">
+<div class="w-0.5 h-32 bg-gray-300 dark:bg-gray-700 mx-auto"></div>
+<div class="text-xs font-bold uppercase tracking-[0.3em] rotate-180 [writing-mode:vertical-lr]">Calmness</div>
+<div class="w-0.5 h-32 bg-gray-300 dark:bg-gray-700 mx-auto"></div>
+</div>
+<div class="fixed top-1/2 right-8 -translate-y-1/2 hidden xl:flex flex-col gap-8 opacity-20">
+<div class="w-0.5 h-32 bg-gray-300 dark:bg-gray-700 mx-auto"></div>
+<div class="text-xs font-bold uppercase tracking-[0.3em] [writing-mode:vertical-lr]">Awareness</div>
+<div class="w-0.5 h-32 bg-gray-300 dark:bg-gray-700 mx-auto"></div>
+</div>
+</body></html>

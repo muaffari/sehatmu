@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Masuk - sehatMu</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#e66e19",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#211811",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen flex flex-col font-display transition-colors duration-300">
+<header class="w-full bg-white dark:bg-[#2d241d] border-b border-solid border-[#f4f2f0] dark:border-[#3d342d] px-6 md:px-10 py-4">
+<div class="max-w-7xl mx-auto flex items-center justify-between">
+<div class="flex items-center gap-3 text-[#181411] dark:text-white">
+<div class="w-8 h-8 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">spa</span>
+</div>
+<h2 class="text-xl font-extrabold leading-tight tracking-tight">sehatMu</h2>
+</div>
+<div class="flex items-center gap-6">
+            <nav class="hidden md:flex items-center gap-8">
+<a class="text-[#181411] dark:text-[#d4ced0] text-sm font-semibold hover:text-primary transition-colors" href="index.html">Beranda</a>
+<a class="text-[#181411] dark:text-[#d4ced0] text-sm font-semibold hover:text-primary transition-colors" href="#">Tentang Kami</a>
+<a class="text-[#181411] dark:text-[#d4ced0] text-sm font-semibold hover:text-primary transition-colors" href="#">Layanan</a>
+</nav>
+<button class="bg-primary/10 text-primary hover:bg-primary hover:text-white px-5 py-2 rounded-lg text-sm font-bold transition-all">
+                    Daftar
+                </button>
+</div>
+</div>
+</header>
+<main class="flex-1 flex items-center justify-center px-4 py-12">
+<div class="w-full max-w-[480px] bg-white dark:bg-[#2d241d] p-8 md:p-10 rounded-xl shadow-sm border border-[#f4f2f0] dark:border-[#3d342d]">
+<div class="text-center mb-10">
+<h1 class="text-[#181411] dark:text-white text-3xl font-bold mb-2">Senang melihatmu lagi</h1>
+<p class="text-[#887263] dark:text-[#a89283] text-sm">Silakan masuk untuk melanjutkan perjalanan emosionalmu.</p>
+</div>
+<form class="space-y-6">
+<div class="flex flex-col gap-2">
+<label class="text-[#181411] dark:text-white text-sm font-bold">Email</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-[#887263]">mail</span>
+<input class="w-full pl-12 pr-4 py-4 rounded-lg border border-[#e5e0dc] dark:border-[#3d342d] bg-white dark:bg-[#211811] text-[#181411] dark:text-white focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all placeholder:text-[#887263]" placeholder="nama@email.com" type="email"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex justify-between items-center">
+<label class="text-[#181411] dark:text-white text-sm font-bold">Kata Sandi</label>
+<a class="text-primary text-xs font-bold hover:underline" href="#">Lupa sandi?</a>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-[#887263]">lock</span>
+<input class="w-full pl-12 pr-12 py-4 rounded-lg border border-[#e5e0dc] dark:border-[#3d342d] bg-white dark:bg-[#211811] text-[#181411] dark:text-white focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all placeholder:text-[#887263]" placeholder="••••••••" type="password"/>
+<button class="absolute right-4 top-1/2 -translate-y-1/2 text-[#887263] hover:text-primary" type="button">
+<span class="material-symbols-outlined">visibility</span>
+</button>
+</div>
+</div>
+<div class="flex items-center gap-2 py-1">
+<input class="w-4 h-4 rounded text-primary border-[#e5e0dc] focus:ring-primary" id="remember" type="checkbox"/>
+<label class="text-sm text-[#887263] dark:text-[#a89283]" for="remember">Ingat saya</label>
+</div>
+                <a href="dashboard.html" class="w-full inline-flex items-center justify-center bg-primary text-white font-bold py-4 rounded-lg hover:bg-[#cf6214] transition-colors shadow-lg shadow-primary/20">
+                    Masuk
+                </a>
+</form>
+<div class="relative my-8">
+<div class="absolute inset-0 flex items-center">
+<div class="w-full border-t border-[#e5e0dc] dark:border-[#3d342d]"></div>
+</div>
+<div class="relative flex justify-center text-xs">
+<span class="bg-white dark:bg-[#2d241d] px-4 text-[#887263] dark:text-[#a89283] uppercase tracking-wider">Atau</span>
+</div>
+</div>
+<div class="grid gap-4">
+                <a href="dashboard.html" class="flex items-center justify-center gap-3 w-full border border-[#e5e0dc] dark:border-[#3d342d] py-3 rounded-lg text-[#181411] dark:text-white font-semibold hover:bg-[#f8f7f6] dark:hover:bg-[#3d342d] transition-colors">
+<span class="material-symbols-outlined">person</span>
+                    Masuk sebagai tamu
+                </a>
+</div>
+<p class="mt-8 text-center text-[#887263] dark:text-[#a89283] text-sm">
+                Belum punya akun? 
+                <a class="text-primary font-bold hover:underline" href="index.html">Daftar sekarang</a>
+</p>
+</div>
+</main>
+<footer class="w-full py-8 px-6 text-center">
+<p class="text-[#887263] dark:text-[#a89283] text-xs">
+            © 2024 sehatMu. Dirancang untuk ketenangan pikiran Anda.
+        </p>
+</footer>
+</body></html>
